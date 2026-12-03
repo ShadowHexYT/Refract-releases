@@ -1,19 +1,19 @@
 {
-  "version": "1.9.1",
-  "notes": "**Fixed**\r\n- **The close button quits Refract.** It used to keep Refract running in the tray (the ^ by the clock). Want the old way back? Turn on Settings → Notifications → \"Closing the window keeps Refract running in the tray\".",
-  "pub_date": "2026-12-03T15:05:54Z",
+  "version": "1.9.2",
+  "notes": "**Fixed**\r\n- **The close button works again.** In v1.9.1 clicking it did nothing. Now it quits Refract all the way.",
+  "pub_date": "2026-12-03T15:32:35Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.1/Refract_1.9.1_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmQ3T2xJWS8zbUFOZTFMUndGV1cvNVcxcEFkcXgwY1VUVGJRd3ZUT1YxZUV3Y0lHd0tQcDNBazNkVlZlajBTaWxQZjh1NDJkL2V5b0RyT09tQThtbXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwMzQ3CWZpbGU6UmVmcmFjdF8xLjkuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjEKM1BZS0p5VWVQZ2pBRHdnRUpZSUNtekFGRVR5SnVzQkVBeUpQMTJBdU1xbFo1N2lhUmJUZlhHYk9HY1Zsb2lwcHBqQzZIcWZMcjdiYXByZ1YzUy95Qnc9PQo="
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.2/Refract_1.9.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmI1NER1VGN5d2wyNEtEU2RxVnJWNkhCaVdiYzBhWE91WG9ISGVaVHpwVUMxaHdoYmtYRUNFMDRxRjdZLzlOSy9oUDVFNFZ3QTlpZUg2NmEyM2FidHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzExOTQ3CWZpbGU6UmVmcmFjdF8xLjkuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjIKc0ZEYjNjdlZBbFhGYzdVRXpER1VKWmx5eENIdmNDRmEvd1UyUHNsb1IyTFJNUlJURGRiOWFWanl4LzFGdVQ5RzZtb1JtR3dUMGVvc0RMSk84QmpiQXc9PQo="
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.1/Refract_1.9.1_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmQ3T2xJWS8zbUFOZTFMUndGV1cvNVcxcEFkcXgwY1VUVGJRd3ZUT1YxZUV3Y0lHd0tQcDNBazNkVlZlajBTaWxQZjh1NDJkL2V5b0RyT09tQThtbXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwMzQ3CWZpbGU6UmVmcmFjdF8xLjkuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjEKM1BZS0p5VWVQZ2pBRHdnRUpZSUNtekFGRVR5SnVzQkVBeUpQMTJBdU1xbFo1N2lhUmJUZlhHYk9HY1Zsb2lwcHBqQzZIcWZMcjdiYXByZ1YzUy95Qnc9PQo="
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.2/Refract_1.9.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmI1NER1VGN5d2wyNEtEU2RxVnJWNkhCaVdiYzBhWE91WG9ISGVaVHpwVUMxaHdoYmtYRUNFMDRxRjdZLzlOSy9oUDVFNFZ3QTlpZUg2NmEyM2FidHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzExOTQ3CWZpbGU6UmVmcmFjdF8xLjkuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjIKc0ZEYjNjdlZBbFhGYzdVRXpER1VKWmx5eENIdmNDRmEvd1UyUHNsb1IyTFJNUlJURGRiOWFWanl4LzFGdVQ5RzZtb1JtR3dUMGVvc0RMSk84QmpiQXc9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.1/Refract_1.9.1_x64_en-US.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmE4VWFNWDZDSFZNc3hzYlZnWWN1WFJ2TEc2cE1rQnd6bG9wWWplQ0MzRHBCWllYRXRGTTBzTk1oYXRtYzBXUUNTVmV3TTY2Y1VjRmQ2NEIwVStLOEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwMzQ3CWZpbGU6UmVmcmFjdF8xLjkuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS45LjEKZ1pwUGJRTkFiRlRDdWN2Z3ZtL1VvMWRiRG5kRkRwK2JYTThUYjkzQVhVWVJrQlVKRzBBZVowaGM0TmdXem0wU2JJcTlzdXI3d0J6T0ZHL0tYNkNXQUE9PQo="
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.2/Refract_1.9.2_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlgya1NkVDN4M1UzMHBxaHJNNVdsTDVRS0hYRVdycjF1bTJyOG5weUNqVnFNN1A0am1aTm5wSXZMeW0rVElVTnlzb3hRdVJXdnNWaHA4eWcydXRjRGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzExOTQ3CWZpbGU6UmVmcmFjdF8xLjkuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS45LjIKY29xcVdkc1k2bFMvS0hIaHIyazlzbXZRdmRRNlIwbjd0MkEvdnlTUHUxV2FxZzk0dWkzZHJFN1ZVK1M1R0krTWhoZzZQMHZnZTBLWUpBemhoZkYzQ1E9PQo="
     }
   }
 }
