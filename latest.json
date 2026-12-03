@@ -1,19 +1,19 @@
 {
-  "version": "1.9.0",
-  "notes": "**New**\r\n- **Fullscreen all streams**: press **Shift+F**, click **Fullscreen** in the multiview toolbar, or pick it from Ctrl+K. Every stream fills the screen in the layout you're using. Press **Esc** or the **Exit fullscreen** button (top left) to leave. The button and cursor hide when you stop moving the mouse.",
-  "pub_date": "2026-12-03T14:35:12Z",
+  "version": "1.9.1",
+  "notes": "**Fixed**\r\n- **The close button quits Refract.** It used to keep Refract running in the tray (the ^ by the clock). Want the old way back? Turn on Settings → Notifications → \"Closing the window keeps Refract running in the tray\".",
+  "pub_date": "2026-12-03T15:05:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmNwakZRRy82VzlaeitSZGtIdlREUGJIUmVndUFUY3pSSUFQdExWYTgxcVNzWlU2NmY0TTNKcWZNZ0lLdklUemVud2NTRVJNMTlFeWt3Q0Z4Sk54YWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4NTAzCWZpbGU6UmVmcmFjdF8xLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjAKQWs0WmdESHluenBUZUJ3N0gwY1orRDZaekxxN0FvSC8xSGh2cUt0SDJuMWxpamtiTTBZSzB0MU1yd0hnYlpWZWZNUWY1cndQVGJGRkhMaExRL3VqQ3c9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.0/Refract_1.9.0_x64-setup.exe"
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.1/Refract_1.9.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmQ3T2xJWS8zbUFOZTFMUndGV1cvNVcxcEFkcXgwY1VUVGJRd3ZUT1YxZUV3Y0lHd0tQcDNBazNkVlZlajBTaWxQZjh1NDJkL2V5b0RyT09tQThtbXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwMzQ3CWZpbGU6UmVmcmFjdF8xLjkuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjEKM1BZS0p5VWVQZ2pBRHdnRUpZSUNtekFGRVR5SnVzQkVBeUpQMTJBdU1xbFo1N2lhUmJUZlhHYk9HY1Zsb2lwcHBqQzZIcWZMcjdiYXByZ1YzUy95Qnc9PQo="
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmNwakZRRy82VzlaeitSZGtIdlREUGJIUmVndUFUY3pSSUFQdExWYTgxcVNzWlU2NmY0TTNKcWZNZ0lLdklUemVud2NTRVJNMTlFeWt3Q0Z4Sk54YWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4NTAzCWZpbGU6UmVmcmFjdF8xLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjAKQWs0WmdESHluenBUZUJ3N0gwY1orRDZaekxxN0FvSC8xSGh2cUt0SDJuMWxpamtiTTBZSzB0MU1yd0hnYlpWZWZNUWY1cndQVGJGRkhMaExRL3VqQ3c9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.0/Refract_1.9.0_x64-setup.exe"
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.1/Refract_1.9.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmQ3T2xJWS8zbUFOZTFMUndGV1cvNVcxcEFkcXgwY1VUVGJRd3ZUT1YxZUV3Y0lHd0tQcDNBazNkVlZlajBTaWxQZjh1NDJkL2V5b0RyT09tQThtbXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwMzQ3CWZpbGU6UmVmcmFjdF8xLjkuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjEKM1BZS0p5VWVQZ2pBRHdnRUpZSUNtekFGRVR5SnVzQkVBeUpQMTJBdU1xbFo1N2lhUmJUZlhHYk9HY1Zsb2lwcHBqQzZIcWZMcjdiYXByZ1YzUy95Qnc9PQo="
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmJtTW1QQVNMRlVsNmpQcTVQNGsyU3lXQUVFSmhNN1VqMVJKbUtQY2Q4TzVlREZHSndBRFpZeTUrWmdHSE1YKzFlT25HMXhranVmQ2hSQ2FoRmxiblEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4NTAzCWZpbGU6UmVmcmFjdF8xLjkuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS45LjAKcWtvWGt2YWdhUkMrRSs2Q0JmbzRGZVRWLzkxZVlTb2RRTzJUN0E4bVlwZE1XOXpQQ0tld0Q0QlUrYndiUVdlc0c3aUhpQ0FwaFlMcW9BUmdRaFF5Q2c9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.0/Refract_1.9.0_x64_en-US.msi"
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.1/Refract_1.9.1_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmE4VWFNWDZDSFZNc3hzYlZnWWN1WFJ2TEc2cE1rQnd6bG9wWWplQ0MzRHBCWllYRXRGTTBzTk1oYXRtYzBXUUNTVmV3TTY2Y1VjRmQ2NEIwVStLOEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwMzQ3CWZpbGU6UmVmcmFjdF8xLjkuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS45LjEKZ1pwUGJRTkFiRlRDdWN2Z3ZtL1VvMWRiRG5kRkRwK2JYTThUYjkzQVhVWVJrQlVKRzBBZVowaGM0TmdXem0wU2JJcTlzdXI3d0J6T0ZHL0tYNkNXQUE9PQo="
     }
   }
 }
