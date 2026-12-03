@@ -1,19 +1,19 @@
 {
-  "version": "1.8.1",
-  "notes": "**Fixed**\r\n- **Much lower GPU, CPU and RAM use**:\r\n  - Muted streams pause while you're on another page, while Refract is minimized, or while they're hidden behind a focused stream. They jump back to live when you return. The stream you're listening to keeps playing.\r\n  - Streams play at lower quality while Refract is minimized or you're on another page, and return to your quality when you come back.\r\n  - **Performance mode** (Settings → Streams, on by default): muted streams play at up to 720p and chat messages appear without animations.\r\n  - Chats only draw the messages you can actually see.\r\n  - The hidden kick.com window uses a much lighter page and closes itself after 10 minutes without Kick.\r\n- **Chat history only keeps the last 10 minutes** (you can pick longer in Settings). Chats you aren't watching are trimmed every minute.\r\n- Fixed a case where a stream could stay paused after coming back to it.",
-  "pub_date": "2026-11-07T17:03:49Z",
+  "version": "1.9.0",
+  "notes": "**New**\r\n- **Fullscreen all streams**: press **Shift+F**, click **Fullscreen** in the multiview toolbar, or pick it from Ctrl+K. Every stream fills the screen in the layout you're using. Press **Esc** or the **Exit fullscreen** button (top left) to leave. The button and cursor hide when you stop moving the mouse.",
+  "pub_date": "2026-12-03T14:35:12Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmVOWERQV2VnVHJhTzNYY210cUsvWDBraVR1ZjBKc2dRK1pwSUpneGlQcEhqakZ4czF0WGJHSDJPSnA5TWs0Zy82MkowSGEvZzRJYjJPbG5hSWNYZWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MDcxMDIyCWZpbGU6UmVmcmFjdF8xLjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS44LjEKNGNpZE1KN3JyUFlycWJ1UzhWQ3hZUTlRYU1BQUs5V1hQd1hWdmFMWDJEazlHaGJOVnVWNFQrOHhCTnZGbUhlbEkvNVR0MStTYStFMWRsVmFKamZzQ2c9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.8.1/Refract_1.8.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmNwakZRRy82VzlaeitSZGtIdlREUGJIUmVndUFUY3pSSUFQdExWYTgxcVNzWlU2NmY0TTNKcWZNZ0lLdklUemVud2NTRVJNMTlFeWt3Q0Z4Sk54YWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4NTAzCWZpbGU6UmVmcmFjdF8xLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjAKQWs0WmdESHluenBUZUJ3N0gwY1orRDZaekxxN0FvSC8xSGh2cUt0SDJuMWxpamtiTTBZSzB0MU1yd0hnYlpWZWZNUWY1cndQVGJGRkhMaExRL3VqQ3c9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.0/Refract_1.9.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmVOWERQV2VnVHJhTzNYY210cUsvWDBraVR1ZjBKc2dRK1pwSUpneGlQcEhqakZ4czF0WGJHSDJPSnA5TWs0Zy82MkowSGEvZzRJYjJPbG5hSWNYZWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MDcxMDIyCWZpbGU6UmVmcmFjdF8xLjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS44LjEKNGNpZE1KN3JyUFlycWJ1UzhWQ3hZUTlRYU1BQUs5V1hQd1hWdmFMWDJEazlHaGJOVnVWNFQrOHhCTnZGbUhlbEkvNVR0MStTYStFMWRsVmFKamZzQ2c9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.8.1/Refract_1.8.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmNwakZRRy82VzlaeitSZGtIdlREUGJIUmVndUFUY3pSSUFQdExWYTgxcVNzWlU2NmY0TTNKcWZNZ0lLdklUemVud2NTRVJNMTlFeWt3Q0Z4Sk54YWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4NTAzCWZpbGU6UmVmcmFjdF8xLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS45LjAKQWs0WmdESHluenBUZUJ3N0gwY1orRDZaekxxN0FvSC8xSGh2cUt0SDJuMWxpamtiTTBZSzB0MU1yd0hnYlpWZWZNUWY1cndQVGJGRkhMaExRL3VqQ3c9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.0/Refract_1.9.0_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlNROWN5cUpOdzBKNnBCVE5VNXZzcDE3N2RiZmoyQUsyN0ZXNXVjSG1JR2JFYWJSNzlNS2k0YU10V0ErMWJRTFFsL2tXK0duSzlBMENtV0dGWVZlNndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MDcxMDIyCWZpbGU6UmVmcmFjdF8xLjguMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS44LjEKSXhudklBbkxpK0NRSmRMSS8wUUNEYUpwaXhBZDZKcENKR0RhekNtU2I0ZHZHdWN4K0VmRU9rdEhjNXV0dWNwVk85ZWNXaXhUVHdUVkNRKzhGcWtRQ0E9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.8.1/Refract_1.8.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmJtTW1QQVNMRlVsNmpQcTVQNGsyU3lXQUVFSmhNN1VqMVJKbUtQY2Q4TzVlREZHSndBRFpZeTUrWmdHSE1YKzFlT25HMXhranVmQ2hSQ2FoRmxiblEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4NTAzCWZpbGU6UmVmcmFjdF8xLjkuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS45LjAKcWtvWGt2YWdhUkMrRSs2Q0JmbzRGZVRWLzkxZVlTb2RRTzJUN0E4bVlwZE1XOXpQQ0tld0Q0QlUrYndiUVdlc0c3aUhpQ0FwaFlMcW9BUmdRaFF5Q2c9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.9.0/Refract_1.9.0_x64_en-US.msi"
     }
   }
 }
