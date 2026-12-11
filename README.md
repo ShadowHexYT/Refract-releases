@@ -22,4 +22,4 @@ The first time you open it, macOS says it can't check the app. Click **Done**, t
   open PowerShell in your Downloads folder and run `Get-FileHash .\Refract_X.Y.Z_x64-setup.exe`. On a Mac, run `shasum -a 256 ~/Downloads/Refract_X.Y.Z_aarch64.dmg` in Terminal.
 - Updates from inside the app are signed. Refract refuses to install an update that wasn't signed by us.
 
-Latest version: **v1.10.0** (2026-12-10)
+Latest version: **v1.11.0** (2026-12-11)
