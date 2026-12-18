@@ -1,23 +1,23 @@
 {
-  "version": "1.11.0",
-  "notes": "**Changed**\r\n- **Achievements and daily quests are gone.** XP and levels now come only from watch time: 1 XP per minute, 1.25 in multiview. The XP and level you already have stay. Prestige and watch streaks stay too, but streaks no longer give XP.\r\n\r\n**Fixed**\r\n- **Merged chat shows the other site's messages.** YouTube messages arrive a few seconds late, so in a busy chat they were placed above what you could see. They now show at the bottom as they arrive.\r\n- **Mac: fewer gray-screen freezes.** Refract's sound effects kept an audio stream open in macOS's video process the whole time the app ran. It now closes after each sound. Achievement pop-ups and sounds, which came in bursts right before a freeze, are gone too.",
-  "pub_date": "2026-12-11T00:26:37Z",
+  "version": "1.11.1",
+  "notes": "**Changed**\r\n- **New app icon.** A crystal prism that splits white light into three even beams, one each for Twitch, Kick and YouTube. The logo in the top bar matches it.\r\n\r\n**Fixed**\r\n- **No more stutter while an ad is blocked.** Refract switched to a different ad-free copy every couple of seconds, and each switch made the video hitch. It now keeps one copy for the whole ad break.",
+  "pub_date": "2026-12-18T16:22:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZldNL05pL0lOa0xJUDJxVkFvLzRRZmlHWkdZS3FvWmkxUm9lQnR2TFZyOWtneWhXejZreVI3eisxS0U5UUpjaEUvTDVpWksyZThZL2lOekR4anJJTlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ4Nzg0CWZpbGU6UmVmcmFjdF8xLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMTEuMApFU3A0TTMyalAyQ2RCTS9EK0pqbExpamsyaWNQdjVLWnM5VUorazg0TFB6OGJ5L1Y5dXU4VnpxWmV2V3A0OGJldjIxS2VwVTJWUUJJWWNRbWkxV2tEUT09Cg==",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.11.0/Refract_1.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlY0MDYyQm1NVFJHRGtmd2hDVGt0VEg5L1NJRmlaYjZieVllSmx1dTNKL1p3a2lMOTJnN2JPSjA4Uzd6MGxodFZObkppM0NsaHhXRENUZEJBUkdydndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEwOTU4CWZpbGU6UmVmcmFjdF8xLjExLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMTEuMQpxQXVJQ1l2WW5oT09RWEpxMWtrVlBKNXFISFdKUjd0MXo3aW1HTUE3bFBOc0dxOHUyaGwyZ1RxYXJ5VXZNUjNKOTRsL25EaUlWdisyVzE2TXIxRkpEQT09Cg==",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.11.1/Refract_1.11.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZldNL05pL0lOa0xJUDJxVkFvLzRRZmlHWkdZS3FvWmkxUm9lQnR2TFZyOWtneWhXejZreVI3eisxS0U5UUpjaEUvTDVpWksyZThZL2lOekR4anJJTlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ4Nzg0CWZpbGU6UmVmcmFjdF8xLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMTEuMApFU3A0TTMyalAyQ2RCTS9EK0pqbExpamsyaWNQdjVLWnM5VUorazg0TFB6OGJ5L1Y5dXU4VnpxWmV2V3A0OGJldjIxS2VwVTJWUUJJWWNRbWkxV2tEUT09Cg==",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.11.0/Refract_1.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlY0MDYyQm1NVFJHRGtmd2hDVGt0VEg5L1NJRmlaYjZieVllSmx1dTNKL1p3a2lMOTJnN2JPSjA4Uzd6MGxodFZObkppM0NsaHhXRENUZEJBUkdydndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEwOTU4CWZpbGU6UmVmcmFjdF8xLjExLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMTEuMQpxQXVJQ1l2WW5oT09RWEpxMWtrVlBKNXFISFdKUjd0MXo3aW1HTUE3bFBOc0dxOHUyaGwyZ1RxYXJ5VXZNUjNKOTRsL25EaUlWdisyVzE2TXIxRkpEQT09Cg==",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.11.1/Refract_1.11.1_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlpzUFcxcU1mc2VVNy8vTmZNekNPVmxYQnVMWXFTdUIrTnF2VG40Q0R4ZUlocnJ0S0tqTjIwOXJZdlY2VmQzaU9WZW9FYThzRk53a1d6QngzMk55WFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ4Nzg0CWZpbGU6UmVmcmFjdF8xLjExLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMTEuMAo5SGZnYmpGdUkrUjF0dUNKZ1BIdlVnL1VSZTZUNEZTTFYwNnFraHRlc2xFL1BsZjgrVEpTaXdkZmozcm9YMWxHajVhWWEvVFJGZERGQTI1UlJ3VlVDQT09Cg==",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.11.0/Refract_1.11.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmVSOUU2NUdEalBrVzc5cXlMWmRVZXUrVHZjVU1UOUh3SURpZEdSN1pzM3Q5Qlp5RFJ0OHkxRTNCUlNnN05UOUJhMUJhMzlMR1g3SmowcGtudWtPOXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEwOTU4CWZpbGU6UmVmcmFjdF8xLjExLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMTEuMQpTNXp3YmhralMwWldQOGpNL1lHVjNkZUNTVTN0VjJKMml2emdta1JLN29nTWJ0T0hBbjdiTEtEcGQrdjB3WDRnUDI2QUEyaDFnaXlpelc1djVOQ2ZEZz09Cg==",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.11.1/Refract_1.11.1_x64_en-US.msi"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlkrdjhMYW5iNEdPUGZzdHN0c2tVSlo3UHgzcXpCU3MvcXVMSm55N0ZJMk1zejU1YnNXT0tqbXh3SW9iOVVCVjFRdHl2L2xVaVlLYlR2Zk1ySDZpSUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ4NTM0CWZpbGU6UmVmcmFjdC5hcHAudGFyLmd6CXZlcnNpb246MS4xMS4wClJMV2IwNklONFI2L29McC9YaFRBK2ZCV2NCVzFkQ0NPdDhna1hTTjcxOFpTNU9aOVNjb2ozcVNBOVhUTGUzejlwTDV3dVhyaDlEaE9PMnd3VmY0WUNnPT0K",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.11.0/Refract_1.11.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmNPMFNXMm12RGFRNDl4U3A1R05pQk9zWmYzTGc3cGJUOWxVSjJDTXBBT2FndnNQVWw0WERkWDhlanU1YWVlcU1tSDlpS2hhRFVNd3RYbkI5bWxiM1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEwNzM0CWZpbGU6UmVmcmFjdC5hcHAudGFyLmd6CXZlcnNpb246MS4xMS4xCjZmTHJvU0NuaFdqMGU5R01pczlVT3dvQ3pCNlFRMUVtQnBoNnVHRXBNK254SWlZcDRTTGpPWjdVbFJsTmdORjJzMFdOT2hGTVo5OW1CamJFNXBWWkFnPT0K",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v1.11.1/Refract_1.11.1_aarch64.app.tar.gz"
     }
   }
 }
