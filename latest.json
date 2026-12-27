@@ -1,23 +1,23 @@
 {
-  "version": "2.1.1",
-  "notes": "**Better**\r\n- **Most long Twitch ad breaks end much sooner.** When every copy of a stream has the ad, Refract now watches for the first copy that's done with it and takes you back to the stream right away. A two or three minute break is often about 30 to 60 seconds now. The countdown shows the shorter time. Some breaks still run their full length.",
-  "pub_date": "2026-12-27T04:04:25Z",
+  "version": "2.2.0",
+  "notes": "**New**\r\n- **Twitch first, then YouTube.** When someone you follow isn't live on Twitch but is live on YouTube, they now show up as live on YouTube, in the strip on the left and in Following. Refract uses the YouTube links on their own Twitch page, so it never guesses. If they start on Twitch while you're watching them on YouTube, Refract offers to switch. You can turn this off in Settings, under Saved channels.\r\n- **YouTube in Browse.** Pick YouTube as the site to see its games and who's live, or leave it on All sites to see everyone together. Someone who's live on both is only listed once, on Twitch.\r\n- **Search for YouTube streams.** Type anything in the search box in Browse to see who's live with it on YouTube.",
+  "pub_date": "2026-12-27T15:11:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlQzelJrcXhWWmFNMThKK0FDVmg0QVRUR0ZucWtnWnNvRmpKZlppV051TGZCMjU1bUh3K1VldVJJS0JmMGhKd1J6dnU3VFcvYzEwYjF1ekZmYnVOZEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQ0MjUzCWZpbGU6UmVmcmFjdF8yLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjEKTXJ3MjNGZUZJRU9lOTNId3RPemw3WXp5aGxHUGYrdy9mLzhMM1lCQzhnZDFyaHlRRzlkMWV4SDZpZDRLbGRBR1JHK1VCZGNMRGE5SXZleDRobmlaQ3c9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.1.1/Refract_2.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmM0MnhmZngyTHNTdDVLckt6WU4zV2xzckJQVm9pRnE0V3h3ZEZreWVWOGt4N1hWVE9aY3BtZFVHbHJDODdLOVE0SWhXcis0REN5YTcyb2RoUmRibmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg0MjQ1CWZpbGU6UmVmcmFjdF8yLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4yLjAKSjZ6bDRvZS9VRFBySTNDUXI1TmV1VUFoNTRkdXhxaUczRnozYngxbjhteTF0VzBLelVGSlMzRGpzcEIyNWJWb2g3cVFNU1dJbVluMjZISWZaVVFkQVE9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.2.0/Refract_2.2.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlQzelJrcXhWWmFNMThKK0FDVmg0QVRUR0ZucWtnWnNvRmpKZlppV051TGZCMjU1bUh3K1VldVJJS0JmMGhKd1J6dnU3VFcvYzEwYjF1ekZmYnVOZEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQ0MjUzCWZpbGU6UmVmcmFjdF8yLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjEKTXJ3MjNGZUZJRU9lOTNId3RPemw3WXp5aGxHUGYrdy9mLzhMM1lCQzhnZDFyaHlRRzlkMWV4SDZpZDRLbGRBR1JHK1VCZGNMRGE5SXZleDRobmlaQ3c9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.1.1/Refract_2.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmM0MnhmZngyTHNTdDVLckt6WU4zV2xzckJQVm9pRnE0V3h3ZEZreWVWOGt4N1hWVE9aY3BtZFVHbHJDODdLOVE0SWhXcis0REN5YTcyb2RoUmRibmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg0MjQ1CWZpbGU6UmVmcmFjdF8yLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4yLjAKSjZ6bDRvZS9VRFBySTNDUXI1TmV1VUFoNTRkdXhxaUczRnozYngxbjhteTF0VzBLelVGSlMzRGpzcEIyNWJWb2g3cVFNU1dJbVluMjZISWZaVVFkQVE9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.2.0/Refract_2.2.0_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmFtbWVSSkltenExWHp4MWJ0SVBwa3krRmdIMnJIN3hBMVNXRU92U2RjNEVwaVRUV1JVUi9LTG9STkpEeEJEVHI2Y0lMNnNDaEVmQjA2NXhqL3pDUVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQ0MjUzCWZpbGU6UmVmcmFjdF8yLjEuMV94NjRfZW4tVVMubXNpCXZlcnNpb246Mi4xLjEKRDhUQitrMUhpZUppZStJM0tQUks1NVJ3T0ZpR2hMS0pKaTJ2ZVRvNGFITU1SMzVhaC9odDRXdGJUWmxiUklPTVZTS2pmOHMxTXNPUE1LYXM4Q2EzREE9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.1.1/Refract_2.1.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmFwZXMxTFAwdytTbkFPem91QnJtbWNIc21aanQ2NmdBKzVZSnl1ZitZSERsckgyczBEUC9ueXhxSWJ5TWx0MkQwUDRMYU5ERnRPZmhUSVpsUitzQ3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg0MjQ1CWZpbGU6UmVmcmFjdF8yLjIuMF94NjRfZW4tVVMubXNpCXZlcnNpb246Mi4yLjAKZkR3dU45MC9yM3FvTVVzMWkvUWFjdWhkRDZqNGxBdS9KUGVRMjVJbmNhblBtNDlES1dmWTRYT0xsck5qbDJNUDV6c2txaXJoeDJ3TG9IbU5YRTV4RGc9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.2.0/Refract_2.2.0_x64_en-US.msi"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmJiL1VUYjA0VVRtaXZVSG5NR0Y1Rm83ZFB6bG44TU9XNVRUTEV2VW1VUjBiUFpHenppV282aHpiSEJMMUxhL0pjOFR3Z3NBNWtGTUdZSHg2c0U0c3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQzOTg4CWZpbGU6UmVmcmFjdC5hcHAudGFyLmd6CXZlcnNpb246Mi4xLjEKRGozcldsWVhrOWJzTTdnUFc3MmRqN3I4bHkwclhuVDR6TlFMS3BkSDRBTC9WSENqdDlLQ0l5eGZyMUZMOCs0REhqbEpNMmtPR0ZUYjFTR3l2Sm1hQnc9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.1.1/Refract_2.1.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlNrRTlhcEswd05YS1lGNWV1c1IxQXRibEFWa3lGL3l3VEpTRlIyN2FnMEl5bkZuRVhBZFFNZ0kwSVNFU1hYVUlaK2RGTjVoZjZxbWFSRCtCc0VSS2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg0MDAxCWZpbGU6UmVmcmFjdC5hcHAudGFyLmd6CXZlcnNpb246Mi4yLjAKQjlEMFJVRVJwdmtsWmlTS3VOVVVSVmhmaGVaVDI5aEZ5R3RONVIxbVpzRmxkeGpwVjF2UjVVKzN5dnpYekV1bEQwVlY2MC9BaytNdUczMUcwbGR0QVE9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.2.0/Refract_2.2.0_aarch64.app.tar.gz"
     }
   }
 }
