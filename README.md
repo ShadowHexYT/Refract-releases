@@ -1,6 +1,6 @@
 # Refract
 
-A desktop Twitch app for Windows and Mac: watch up to 4 streams at once, Chatterino-style chat with BTTV, FFZ and 7TV emotes, Moments, achievements and more.
+Watch up to six Twitch, Kick, or YouTube streams at once on Windows and Mac. Keep chats separate, stack two next to your streams, or combine them in one feed labeled by creator.
 
 Follow each chat with BTTV, FFZ and 7TV emotes. Open Twitch to claim a bonus and the window closes once the chest is gone.
 
@@ -24,4 +24,4 @@ The first time you open it, macOS says it can't check the app. Click **Done**, t
   open PowerShell in your Downloads folder and run `Get-FileHash .\Refract_X.Y.Z_x64-setup.exe`. On a Mac, run `shasum -a 256 ~/Downloads/Refract_X.Y.Z_aarch64.dmg` in Terminal.
 - Updates from inside the app are signed. Refract refuses to install an update that wasn't signed by us.
 
-Latest version: **v2.3.1** (2026-12-27)
+[Latest version **v2.3.3**](https://github.com/ShadowHexYT/Refract-releases/releases/tag/v2.3.3) (2026-12-29)
