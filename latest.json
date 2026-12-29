@@ -1,23 +1,23 @@
 {
-  "version": "2.3.1",
-  "notes": "**Better**\r\n- **Clicking a channel on the left now switches to it.** It takes the place of the selected stream (the one you're hearing) instead of adding another one. To add it next to your streams, right-click it and pick Add stream.\r\n- **Claiming a bonus chest is quicker.** The Claim button opens a small Twitch window. Click the chest, and the window closes by itself. Twitch only takes that click on its own page.",
-  "pub_date": "2026-12-27T19:32:53Z",
-  "platforms": {
-    "windows-x86_64": {
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.1/Refract_2.3.1_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZllpeWtYUmNweWZac1dFZ2ovTkhNMWwrRUhjaHVYMGp1OXhWajh4ZXFrczNMbnFEYjhyNy9jWWo0V3BZSVpEcCs1aGhVcmp5Qk5SZ25GeHpCMkVjWGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk5OTYxCWZpbGU6UmVmcmFjdF8yLjMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjEKQ2txd0ViK21ZamNhUFV1dU5IM1BYZ2x2UDArZXp1dkx3R0xQRkJXcmVTRU81ZktaZk9YWFpGUVljUUR5RE5ZMmMyeVRWc29MaXB5UDJ4Wk9idFoyRGc9PQo="
-    },
-    "windows-x86_64-nsis": {
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.1/Refract_2.3.1_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZllpeWtYUmNweWZac1dFZ2ovTkhNMWwrRUhjaHVYMGp1OXhWajh4ZXFrczNMbnFEYjhyNy9jWWo0V3BZSVpEcCs1aGhVcmp5Qk5SZ25GeHpCMkVjWGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk5OTYxCWZpbGU6UmVmcmFjdF8yLjMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjEKQ2txd0ViK21ZamNhUFV1dU5IM1BYZ2x2UDArZXp1dkx3R0xQRkJXcmVTRU81ZktaZk9YWFpGUVljUUR5RE5ZMmMyeVRWc29MaXB5UDJ4Wk9idFoyRGc9PQo="
-    },
-    "windows-x86_64-msi": {
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.1/Refract_2.3.1_x64_en-US.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlVHamxGV2JtLyt4LzRxenozMXpVOVArMWZURmljZE1FNG5NYzc4bE5RcThmejZyZVp2TENIUW1HN0IyMFl1ZTBQbHc3LzJiRXlnRVZTOC9yaG9LaUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk5OTYxCWZpbGU6UmVmcmFjdF8yLjMuMV94NjRfZW4tVVMubXNpCXZlcnNpb246Mi4zLjEKQ0tlTTJQZ3RzaW1EYUp4TEJZanQrNGhVQ0JWV0NKSnlpL2w3VzdYZnVybTFDNlRLVWZCbllrWEg0SjVOMmVZTUg2OHdiQVMxZDZWZkJvZDZ5WHNvRHc9PQo="
-    },
-    "darwin-aarch64": {
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.1/Refract_2.3.1_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlZBMGlpQW54MFJQREdkczRoNjIvSWt1M3dJYTBWZis4Y0wrMVl4bmJHVCtudFhvQ3YvZVFBZ0V2Wmh2b0YwNkJFditiNlovSldLN0RPaiswTk53NkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk5Njc5CWZpbGU6UmVmcmFjdC5hcHAudGFyLmd6CXZlcnNpb246Mi4zLjEKaTFTVzIybERtUnRDcEhENElveXBPdUlZVjU2YW9TbWZRQUFFTE9lbnpTUGJUNDRXM2RPS1FyUTJ2V1kxODRMRzJmTEMvYjExQU1VZnl2OW5tRko4Q3c9PQo="
-    }
-  }
+    "version":  "2.3.2",
+    "notes":  "**Fixed**\n- Twitch bonus chest windows now close when the original chest disappears, even if another bonus is ready. Repeated clicks reuse the window. Refract checks less data and stops checking when the window closes or fails to open.",
+    "pub_date":  "2026-12-29T19:42:30Z",
+    "platforms":  {
+                      "darwin-aarch64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlpPYzhhRVJDTW9jVkVKVE83eUFkb3FobklsQjh6SmJYUWJham4zaXBPbUtlc0JZVXdJV2VDUDl5ZGxJcG82SXdZcFFlVHhDYTloM2dUV01pbmZMYkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTczMjE5CWZpbGU6UmVmcmFjdF8yLjMuMl9hYXJjaDY0LmFwcC50YXIuZ3oKd0NRaDVQMnZQQVRxOVpUU3Z5bHlxd1hYdUxQMEtTVmxMSEJBZjZ2S2xUSEdOa0JmZ1l0U1NmTWtCUG1pWEhXWmJLeVRGRXVKbFpEaDljZzFLRlQvQ3c9PQo=",
+                                             "url":  "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.2/Refract_2.3.2_aarch64.app.tar.gz"
+                                         },
+                      "windows-x86_64-msi":  {
+                                                 "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZllmcFJqZHcxRjE0MVRDVTBPc25LU2w0WGhNMFZnVU9qdTNnSFFiaDgwRDhBT3cvQ042aGVBNHRFZFhTUlNRSUQ4N3I0NGFtWUlnWG1Lc082amtYT2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTczMzQwCWZpbGU6UmVmcmFjdF8yLjMuMl94NjRfZW4tVVMubXNpCXZlcnNpb246Mi4zLjIKdkhXQjhBekpTblc3SmtpRFhLeXpvZE1SVmhiTEF0RkFpVFdITGV0aFgzNVVzejVwU2JGRWpwZGVBVkYxdi9UbExsemd1Zjh5MDgzYjA2VjkwRlgxQUE9PQo=",
+                                                 "url":  "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.2/Refract_2.3.2_x64_en-US.msi"
+                                             },
+                      "windows-x86_64-nsis":  {
+                                                  "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmR5blV2bkphempkNXNJM2dsYVdQMktBMzR0RnFhRVBWVm42elNNNExkY2x4NjBCc2YydEJiMmo5UXBYdWcrNUI3cnVyMzNvVTRMV3dpVFhTYjBxbmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTczMzQwCWZpbGU6UmVmcmFjdF8yLjMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjIKZ2lyZGpTaWNVU2xnVWZ6Mm1VQmU3VjJjbThETlZlRmZRUEJQOG0yVDRhQ3VMMExCdmIwZ3VVZVlRb09UMU1KVnlNREI4ekJsMk8yVnI3aUVnS3Z0Q3c9PQo=",
+                                                  "url":  "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.2/Refract_2.3.2_x64-setup.exe"
+                                              },
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmR5blV2bkphempkNXNJM2dsYVdQMktBMzR0RnFhRVBWVm42elNNNExkY2x4NjBCc2YydEJiMmo5UXBYdWcrNUI3cnVyMzNvVTRMV3dpVFhTYjBxbmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTczMzQwCWZpbGU6UmVmcmFjdF8yLjMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjIKZ2lyZGpTaWNVU2xnVWZ6Mm1VQmU3VjJjbThETlZlRmZRUEJQOG0yVDRhQ3VMMExCdmIwZ3VVZVlRb09UMU1KVnlNREI4ekJsMk8yVnI3aUVnS3Z0Q3c9PQo=",
+                                             "url":  "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.2/Refract_2.3.2_x64-setup.exe"
+                                         }
+                  }
 }
