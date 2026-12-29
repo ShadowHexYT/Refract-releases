@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "refract",
+  "name": "Refract",
+  "type": "app",
+  "author": "Hunter",
+  "description": "Watch up to four Twitch, Kick or YouTube streams in custom layouts on Windows and Mac. Follow chats, save moments and claim Twitch bonuses.",
+  "asset": "_x64-setup.exe",
+  "installArgs": [
+    "/S"
+  ],
+  "detectName": "Refract",
+  "tags": [
+    "Twitch"
+  ],
+  "icon": "icon.png"
+}

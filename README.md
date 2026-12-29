@@ -2,6 +2,8 @@
 
 A desktop Twitch app for Windows and Mac: watch up to 4 streams at once, Chatterino-style chat with BTTV, FFZ and 7TV emotes, Moments, achievements and more.
 
+Follow each chat with BTTV, FFZ and 7TV emotes. Open Twitch to claim a bonus and the window closes once the chest is gone.
+
 ## Download
 
 **Get Refract only from this page:** [Latest release](https://github.com/ShadowHexYT/Refract-releases/releases/latest)
