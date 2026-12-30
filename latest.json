@@ -1,19 +1,19 @@
 {
-  "version": "2.3.4",
-  "notes": "Refract now uses the same multistream icon in the Windows app, tray, installer, and FrozenKingdom. This update is for Windows. The latest [Mac release](https://github.com/ShadowHexYT/Refract-releases/releases/tag/v2.3.3) is unchanged.",
-  "pub_date": "2026-12-30T01:38:22.902Z",
+  "version": "2.3.5",
+  "notes": "The Windows setup program and uninstaller now show the same matte multistream icon as Refract. This update is for Windows. The latest [Mac release](https://github.com/ShadowHexYT/Refract-releases/releases/tag/v2.3.3) is unchanged.",
+  "pub_date": "2026-12-30T01:42:28.259Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmRtUDM5UjY1d3FSNjA3eGRteENHU0R6TFA5T0tFZlV3RnBkKzRyenRxZ01sWHk3cVBFUmViS0M1RVJyVzhUOEdrdFRCaXVnTEh4dUdHaW80UkV5UlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0NjY0CWZpbGU6UmVmcmFjdF8yLjMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjQKMEY3dExrbmt3TTZWTnM4RWwvUnRDdDlhYWhkcVVEaHdZd1JJM01ya3Nlc1dmd1p1bTRxYWdLV3hvUThuUW1qSnU2QkhFSVJNbGNuaEhJbWo3amoyQnc9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.4/Refract_2.3.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmJaYzJTQjZZUVZsRFo2bGNtbzVSZHgzWnZjTGRPMG1iMVdkdjVEUmc2Yk1jajFDZEdKMVNZYXlpdk13TlM1RlpyVjZSdGVSQ2ZhZmo1elRORVFJelFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0OTMyCWZpbGU6UmVmcmFjdF8yLjMuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjUKa1J3YmlyTFlqa1RhK1FrOFVrc1pFTzdDRzVqL05oRW1rTHVHYm51VGRjaEF2bmxDSFRPSmcyNHNnVmVHTkUwd0lYb3BMcWMzR291VjNKTXoyVmY2RHc9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.5/Refract_2.3.5_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmRtUDM5UjY1d3FSNjA3eGRteENHU0R6TFA5T0tFZlV3RnBkKzRyenRxZ01sWHk3cVBFUmViS0M1RVJyVzhUOEdrdFRCaXVnTEh4dUdHaW80UkV5UlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0NjY0CWZpbGU6UmVmcmFjdF8yLjMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjQKMEY3dExrbmt3TTZWTnM4RWwvUnRDdDlhYWhkcVVEaHdZd1JJM01ya3Nlc1dmd1p1bTRxYWdLV3hvUThuUW1qSnU2QkhFSVJNbGNuaEhJbWo3amoyQnc9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.4/Refract_2.3.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmJaYzJTQjZZUVZsRFo2bGNtbzVSZHgzWnZjTGRPMG1iMVdkdjVEUmc2Yk1jajFDZEdKMVNZYXlpdk13TlM1RlpyVjZSdGVSQ2ZhZmo1elRORVFJelFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0OTMyCWZpbGU6UmVmcmFjdF8yLjMuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjUKa1J3YmlyTFlqa1RhK1FrOFVrc1pFTzdDRzVqL05oRW1rTHVHYm51VGRjaEF2bmxDSFRPSmcyNHNnVmVHTkUwd0lYb3BMcWMzR291VjNKTXoyVmY2RHc9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.5/Refract_2.3.5_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlRGcy96VjNMenczK3hiUDRBaFJVNklweFQ5QzYzWHhNRlYyeHcvWW9ZV2p5dnhIOStxOE4xL1NqQXlxM3ZCeENON0srMlhGUnR0Y2I2NXZHTWlwUHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0NjY0CWZpbGU6UmVmcmFjdF8yLjMuNF94NjRfZW4tVVMubXNpCXZlcnNpb246Mi4zLjQKTVlkL3ZrSkZPMXUxMmlDb1dVazJBWThQa3JydTEwZGtGNXVlK2x6cDNrMmdaY0JDb1p3amV5ZVR0R0I3Vnlna2pWUTBHTmVSNnVwT2tjS3hueTJHQnc9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.4/Refract_2.3.4_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlNYdzVLK2l2Q0hSa1VxbjIvbjZMNEROMEgvZWZKV0JCeGFqcVZSMCtxTmVVeVBjK3JJczRtZDQ4YVNXL2FVMzF6S1AzN3NtU1djTFl2cjZRZ1ArTWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0OTMyCWZpbGU6UmVmcmFjdF8yLjMuNV94NjRfZW4tVVMubXNpCXZlcnNpb246Mi4zLjUKZVNxQmxuS2hkRy9OdFhuSHdaUG1NSHdLaGN2NHhXc0Z5R1hLYlVqNVhFRWdOajBQa2dNQ3NaNGtvbDNmajhzMEs2Vk1KK0x6cnZTMGhIWEFEMWI3Q1E9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.5/Refract_2.3.5_x64_en-US.msi"
     }
   }
 }
