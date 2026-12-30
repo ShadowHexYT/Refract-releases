@@ -1,23 +1,19 @@
 {
-  "version": "2.3.3",
-  "notes": "**Better**\n- Refract loads pages as you open them. The video player loads alongside your first stream request, and the player and chat share channel lookups.\n- Busy combined chats do less work while you follow live. Chat history opens one page at a time, even with a large archive.\n- Ctrl+Tab and Ctrl+Shift+Tab move through the chats you can see. Selecting the lower chat in a split swaps the two panes.\n\n**Fixed**\n- Picking a category from search shows its live streams. Going back keeps your search.\n- Loading older chat history keeps messages that arrived in the same millisecond, even across page breaks.\n- Switching pages while a stream loads no longer leaves it waiting for video when you come back. Closing a Kick clip stops its player.\n- The command palette follows your fullscreen chat setting. Arrow keys keep the selected menu item in view.",
-  "pub_date": "2026-12-29T23:50:49Z",
+  "version": "2.3.4",
+  "notes": "Refract now uses the same multistream icon in the Windows app, tray, installer, and FrozenKingdom. This update is for Windows. The latest [Mac release](https://github.com/ShadowHexYT/Refract-releases/releases/tag/v2.3.3) is unchanged.",
+  "pub_date": "2026-12-30T01:38:22.902Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZldMQ01tOWFtVmtCbEdodm5pbnh6d1c4RjFwZ1FXcEdwdzJNdGFRM2cvSExKUUtYMG1va2tMemRYMTFQU3YxZ0ozYnNKSzU0ejRQbUQ3d2NoQjcyb0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg4MTA2CWZpbGU6UmVmcmFjdF8yLjMuM194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjMKSVdpRVM1MHlSdTlOWFAvcHI1RWNRamppUmFFRzhldU1ZMVhDcGdBaTV0NEdmelV6dDF3QnFmNEFBcmJrQUZEbjBUakNyN3lRaEJpNG12V1lLVDZLREE9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.3/Refract_2.3.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmRtUDM5UjY1d3FSNjA3eGRteENHU0R6TFA5T0tFZlV3RnBkKzRyenRxZ01sWHk3cVBFUmViS0M1RVJyVzhUOEdrdFRCaXVnTEh4dUdHaW80UkV5UlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0NjY0CWZpbGU6UmVmcmFjdF8yLjMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjQKMEY3dExrbmt3TTZWTnM4RWwvUnRDdDlhYWhkcVVEaHdZd1JJM01ya3Nlc1dmd1p1bTRxYWdLV3hvUThuUW1qSnU2QkhFSVJNbGNuaEhJbWo3amoyQnc9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.4/Refract_2.3.4_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZldMQ01tOWFtVmtCbEdodm5pbnh6d1c4RjFwZ1FXcEdwdzJNdGFRM2cvSExKUUtYMG1va2tMemRYMTFQU3YxZ0ozYnNKSzU0ejRQbUQ3d2NoQjcyb0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg4MTA2CWZpbGU6UmVmcmFjdF8yLjMuM194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjMKSVdpRVM1MHlSdTlOWFAvcHI1RWNRamppUmFFRzhldU1ZMVhDcGdBaTV0NEdmelV6dDF3QnFmNEFBcmJrQUZEbjBUakNyN3lRaEJpNG12V1lLVDZLREE9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.3/Refract_2.3.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmRtUDM5UjY1d3FSNjA3eGRteENHU0R6TFA5T0tFZlV3RnBkKzRyenRxZ01sWHk3cVBFUmViS0M1RVJyVzhUOEdrdFRCaXVnTEh4dUdHaW80UkV5UlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0NjY0CWZpbGU6UmVmcmFjdF8yLjMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjQKMEY3dExrbmt3TTZWTnM4RWwvUnRDdDlhYWhkcVVEaHdZd1JJM01ya3Nlc1dmd1p1bTRxYWdLV3hvUThuUW1qSnU2QkhFSVJNbGNuaEhJbWo3amoyQnc9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.4/Refract_2.3.4_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlMvTWFicUVDbDNVODcwMVhMWHU2b2xLNHhLZ2Y1eElCOFVFa0hXQTI3YVBZY0FRNWxnTmFjbGZsQm9Mdm9oNUdTS0c4bGhUQjArQ0tFY1AyOXlHSndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg4MTA2CWZpbGU6UmVmcmFjdF8yLjMuM194NjRfZW4tVVMubXNpCXZlcnNpb246Mi4zLjMKVlNDdnRMQnNrUFdzTnAwZGM3QkVmeU95TTFwdWJyYTR0RStRSFVoTUtpVjZTeEpTdjRjUFhwN2d0TWthNzg4TENDdGVOZnF5V0pZd1FMSUlESElwQ1E9PQo=",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.3/Refract_2.3.3_x64_en-US.msi"
-    },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlVqZXFLSmlhb1dBN3ppYlRxT2gwOFpqVFVHVVNMNDNXMFhRWllqWlkzNHgyait6TUx6bnBhSFd0VUs1Tlc3NUFsVE5wS0daVGNLTllYN0tCTHNCL1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg4MDk1CWZpbGU6UmVmcmFjdF8yLjMuM19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjMuMwo3VHBEQTE4OFlMTEpUSXovbVV6cGpyVHFUU1lNRDJ3c3RJaUpZczlIMFVQQmFqd3BWZkVwOVhZdWVWTXlqL3ByTTVwTzdXRUVmVW82NUU4bXJYNWxEZz09Cg==",
-      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.3/Refract_2.3.3_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlRGcy96VjNMenczK3hiUDRBaFJVNklweFQ5QzYzWHhNRlYyeHcvWW9ZV2p5dnhIOStxOE4xL1NqQXlxM3ZCeENON0srMlhGUnR0Y2I2NXZHTWlwUHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0NjY0CWZpbGU6UmVmcmFjdF8yLjMuNF94NjRfZW4tVVMubXNpCXZlcnNpb246Mi4zLjQKTVlkL3ZrSkZPMXUxMmlDb1dVazJBWThQa3JydTEwZGtGNXVlK2x6cDNrMmdaY0JDb1p3amV5ZVR0R0I3Vnlna2pWUTBHTmVSNnVwT2tjS3hueTJHQnc9PQo=",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.4/Refract_2.3.4_x64_en-US.msi"
     }
   }
 }
