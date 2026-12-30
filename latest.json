@@ -1,6 +1,6 @@
 {
   "version": "2.3.5",
-  "notes": "The Windows setup program and uninstaller now show the same matte multistream icon as Refract. This update is for Windows. The latest [Mac release](https://github.com/ShadowHexYT/Refract-releases/releases/tag/v2.3.3) is unchanged.",
+  "notes": "Refract now uses the matte multistream icon on Windows and Apple silicon Macs.",
   "pub_date": "2026-12-30T01:42:28.259Z",
   "platforms": {
     "windows-x86_64": {
@@ -14,6 +14,10 @@
     "windows-x86_64-msi": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZlNYdzVLK2l2Q0hSa1VxbjIvbjZMNEROMEgvZWZKV0JCeGFqcVZSMCtxTmVVeVBjK3JJczRtZDQ4YVNXL2FVMzF6S1AzN3NtU1djTFl2cjZRZ1ArTWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk0OTMyCWZpbGU6UmVmcmFjdF8yLjMuNV94NjRfZW4tVVMubXNpCXZlcnNpb246Mi4zLjUKZVNxQmxuS2hkRy9OdFhuSHdaUG1NSHdLaGN2NHhXc0Z5R1hLYlVqNVhFRWdOajBQa2dNQ3NaNGtvbDNmajhzMEs2Vk1KK0x6cnZTMGhIWEFEMWI3Q1E9PQo=",
       "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.5/Refract_2.3.5_x64_en-US.msi"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUHBCS0ErQ09SZmI1WGhNemd1U1dvaFBxK0s4aUlDSWd0bk1EOEFYMnhTcXZCbnhCWWo5dTZsNk8vbDZkMVgvK3BOT0M1K2tpeUM2cWZqSHoyem5zRG53SVZnQkZDZGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk2NDM1CWZpbGU6UmVmcmFjdF8yLjMuNV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjMuNQo2VW9mZTc4TnhHdkJWUTdpOFdiWnFYYnA4OXVSWWlvVW9Gc2M2dldHRG9XN1FCMWVLelAzVWZzQzEySHB0aUFyZkdEQkhta3haQmdEMmV2b2xGMnpEUT09Cg==",
+      "url": "https://github.com/ShadowHexYT/Refract-releases/releases/download/v2.3.5/Refract_2.3.5_aarch64.app.tar.gz"
     }
   }
 }
